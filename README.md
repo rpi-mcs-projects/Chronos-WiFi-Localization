@@ -105,11 +105,9 @@ D. Vasisht, S. Kumar, and D. Katabi, “Decimeter-Level Localization with a Sing
 
 [Original Chronos paper and presentation](https://www.usenix.org/conference/nsdi16/technical-sessions/presentation/vasisht)
 
-The simulation is based on the phase/ToF estimation principle in Section 3 and Figure 2 of the paper. The project uses a simplified synthetic single-path model and a grid-search estimator, rather than reproducing the full Chronos hardware and algorithms.
 
-**[Confirm and document any reused source code, modifications, assistance, and AI use in accordance with the course policy before submission.]**
 
 ## Project Documents
 
-- `documents/Chronos_Final_Report.pdf`
-- `documents/Chronos_Final_Presentation.pdf`
+- `Chronos_Final_Report.pdf`
+- `ModComm Project Presentation.pdf`
