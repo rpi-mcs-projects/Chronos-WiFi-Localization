@@ -109,5 +109,5 @@ The simulation is based on the phase/ToF estimation principle in Section 3 and F
 
 ## Project Documents
 
-- [Final presentation](documents/ModComm%20Project%20Presentation%20%282%29.pdf)
+- Final presentation: ModComm Project Presentation (2)
 - Final report: pending upload.
